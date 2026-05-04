@@ -1,8 +1,16 @@
 import fastify from "fastify";
+import cors from "@fastify/cors";
 import { teams } from "./data/teams";
 import { drivers } from "./data/drivers";
 
 const server = fastify({ logger: true });
+
+// # Configuração do cors, todas as origens podem acessar a API pelo método GET
+
+server.register(cors, {
+  origin: "*",
+  methods: ["GET"],
+});
 
 // # Métodos GET para listar teams (equipes) e drivers (pilotos)
 
