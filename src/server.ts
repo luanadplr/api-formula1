@@ -17,7 +17,7 @@ server.get("/drivers", async (request, response) => {
 });
 
 // # Filtrar o piloto pelo id
-// # interface DriverParams para criar um modelo de paramêtros
+// # interface DriverParams para criar um modelo de paramêtros dessa rota
 
 interface DriverParams {
   id: string;
